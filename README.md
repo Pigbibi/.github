@@ -17,7 +17,7 @@ repositories.
 | `scripts/check_hygiene.py` | Local documentation and leak-prevention check |
 
 Reusable pull request governance actions live in
-[Pigbibi/PrGovernance](https://github.com/Pigbibi/PrGovernance).
+[CodeGovernanceLab/PrGovernance](https://github.com/CodeGovernanceLab/PrGovernance).
 
 ## Usage
 
