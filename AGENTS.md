@@ -46,6 +46,11 @@ python3 scripts/check_hygiene.py --strict
 - Judge whether a change is clean using `git diff` and `git ls-files`.
 <!-- content-boundary:end -->
 
+## Agent identities
+
+- Coding agents act through the CGL Agent Builder App (push branches, open pull requests); only the CGL Agent Coordinator App merges to the default branch, which branch rules enforce. Never use a personal login or token from an agent session.
+- Roles, authority limits, and host setup: [CodeGovernanceLab/AgentOps](https://github.com/CodeGovernanceLab/AgentOps/blob/main/docs/roles.md).
+
 ## Commits and pull requests
 
 - Use English Conventional Commits with commit headers ≤ 72 characters.
