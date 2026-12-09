@@ -35,6 +35,10 @@ CONVENTIONAL_ANYWHERE = {
     "AGENTS.md",
     "CLAUDE.md",
     "GEMINI.md",
+    "SKILL.md",
+    "MEMORY.md",
+    "SOUL.md",
+    "TOOLS.md",
 }
 CONVENTIONAL_ROOT_ONLY = {"CLAUDE.md", "GEMINI.md", "LICENSE"}
 
